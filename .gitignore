@@ -1,0 +1,88 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+ENV/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Project specific
+*.log
+*.tmp
+*.temp
+tempCodeRunnerFile.py
+PyWhatKit_DB.txt
+
+# Large model files (optional - uncomment if you want to exclude)
+# *.pt
+# *.weights
+
+# Large video files (optional - uncomment if you want to exclude)
+# *.mp4
+# *.avi
+# *.mov
+# *.mkv
+
+# Violation images (optional - uncomment if too many)
+# violation_images/
+# trible/violation_images/
+
+# Partial downloads
+*.partial
+
+# Environment variables
+.env
+.env.local
+
+# Windows
+*.bat
+# Keep deployment scripts, but you can exclude test scripts
+# test_*.py
+
+# MacOS
+.DS_Store
+
+# Linux
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets and credentials
+secrets.json
+credentials.json
+config.json
+
+# Cloudflare tunnel credentials (if any)
+.cloudflared/
+
+# Large files that might be in subdirectories
+*.dav
+
